@@ -1,0 +1,120 @@
+/* ── SmartNotes: Purple Glassmorphism ── */
+
+.smart-notes {
+  white-space: pre-wrap;
+  word-break: break-word;
+  line-height: 1.6;
+  font-size: inherit;
+  color: inherit;
+}
+
+/* ── Phone Link ── */
+.smart-phone-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent);
+  background: rgba(139, 92, 246, 0.08);
+  padding: 2px 8px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9em;
+  transition: background 0.18s, color 0.18s;
+}
+
+.smart-phone-link:hover {
+  background: rgba(139, 92, 246, 0.14);
+  color: var(--accent-hover);
+}
+
+.phone-icon {
+  font-size: 0.95em;
+}
+
+/* ── URL Link ── */
+.smart-url-link {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(139, 92, 246, 0.25);
+  transition: border-color 0.18s, color 0.18s;
+}
+
+.smart-url-link:hover {
+  color: var(--accent-hover);
+  border-bottom-color: var(--accent);
+}
+
+/* ── Instagram Link ── */
+.smart-instagram {
+  display: inline;
+}
+
+.smart-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(193, 53, 132, 0.08), rgba(139, 92, 246, 0.08));
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88em;
+  color: #c13584;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.smart-instagram-link:hover {
+  background: linear-gradient(135deg, rgba(193, 53, 132, 0.14), rgba(139, 92, 246, 0.14));
+  border-color: rgba(193, 53, 132, 0.3);
+}
+
+.instagram-icon {
+  font-size: 1.05em;
+}
+
+.instagram-url {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ── Instagram Embed Button ── */
+.btn-instagram-embed {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  margin-left: 6px;
+  border: 1px solid rgba(193, 53, 132, 0.3);
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.5);
+  color: #c13584;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.btn-instagram-embed:hover {
+  background: rgba(193, 53, 132, 0.08);
+  border-color: #c13584;
+}
+
+/* ── Instagram Embed Container ── */
+.smart-instagram-embed {
+  margin: 8px 0;
+  border: 1px solid var(--glass-border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.smart-instagram-embed iframe {
+  width: 100%;
+  border: none;
+  display: block;
+}
